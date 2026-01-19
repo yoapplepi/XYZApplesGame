@@ -37,7 +37,6 @@ namespace ApplesGame
     {
         apple.isEaten = false;
 
-        // Собираем позиции других яблок
         std::vector<Position2D> occupiedPositions;
 
         for (const auto& other : apples)

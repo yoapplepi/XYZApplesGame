@@ -26,10 +26,12 @@ namespace ApplesGame
 
         std::vector<ScoreRecord> top;
         int count = 0;
-        for (auto it = sortedRecords.rbegin(); it != sortedRecords.rend() && count < n; ++it) {
+        for (auto it = sortedRecords.rbegin(); it != sortedRecords.rend() && count < n; ++it) 
+        {
             top.push_back({ it->second, it->first });
             count++;
         }
+
         return top;
     }
 
@@ -56,6 +58,7 @@ namespace ApplesGame
         {
             ss << i + 1 << ". " << topRecords[i].name << ": " << topRecords[i].score << "\n";
         }
+
         ss << "\nESC - Back to Menu";
         sf::Text tableText;
         tableText.setFont(font);
